@@ -1,0 +1,61 @@
+*{
+  margin: 0;
+  padding: 0;
+
+  transition:.8s ease-in-out;
+
+  color: var(--textcolor);
+}
+
+:root{
+  --light1: #b6b0a2;
+  --light2: #e6e4e0;
+  --light3: #b9b99d;
+  --light4: #8a8a8a;
+  --light5: #e2a675;
+  --textcolor: #dc7474;
+  --dark1: #2f2f2f;
+  --dark2: #5e5e5e;
+  --dark3: #858480;
+  --dark4: #475740;
+  --dark5: #541818;
+}
+
+[data-theme="dark"]{
+  --bg: var(--dark1);
+  --box1:var(--dark2);
+  --box2:var(--dark3);
+  --box3:var(--dark4);
+  --box4:var(--dark5);
+  --contrast:var(--light1);
+}
+
+[data-theme="light"]{
+  --bg: var(--light1);
+  --box1:var(--light2);
+  --box2:var(--light3);
+  --box3:var(--light4);
+  --box4:var(--light5);
+  --contrast:var(--dark1);
+}
+
+body{
+  background-color: var(--bg);
+  display: flex;
+  justify-content: center;
+
+  height: 100vh;
+  width: 100%;
+}
+
+.authinfo-box{
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  height: 100%;
+  width: 100%;
+
+}
+
